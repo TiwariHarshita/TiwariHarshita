@@ -37,4 +37,4 @@ I'm a full-stack developer intern at NullClass and a final-year B.Tech student (
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/harshita-t-3075a8297) · [harshitatiwari0012@gmail.com](mailto:harshitatiwari0012@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tiwariharshita12) · [harshitatiwari0012@gmail.com](mailto:harshitatiwari0012@gmail.com)
