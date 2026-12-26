@@ -1,6 +1,6 @@
 # Hi, I'm Harshita 👋
 
-I'm a full-stack developer intern at NullClass and a final-year B.Tech student (Electronics and Communication) at LNMIIT, Jaipur. I build backend services, full-stack apps and developer tools, mostly in TypeScript, JavaScript and Python.
+I'm a full-stack developer intern at NullClass and a final-year B.Tech student (Electronics and Communication), based in Jaipur. I build backend services, full-stack apps and developer tools, mostly in TypeScript, JavaScript and Python.
 
 **Ask my AI representative about my work, or book a call:** [echopair-gray.vercel.app](https://echopair-gray.vercel.app)
 
@@ -32,8 +32,8 @@ I'm a full-stack developer intern at NullClass and a final-year B.Tech student (
 
 ## Community
 
-- Tech lead for Vivacity 2025, LNMIIT's cultural fest website, with a team of six
-- Ran React workshops for 40+ students with Google Developer Group LNMIIT
+- Tech lead for the Vivacity 2025 cultural fest website, with a team of six
+- Ran React workshops for 40+ students with Google Developer Group
 
 ## Contact
 
