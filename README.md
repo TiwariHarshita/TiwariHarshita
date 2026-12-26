@@ -1,40 +1,40 @@
 # Hi, I'm Harshita 👋
 
-I'm a full-stack developer intern at NullClass and a final-year B.Tech student (Electronics and Communication), based in Jaipur. I build backend services, full-stack apps and developer tools, mostly in TypeScript, JavaScript and Python.
+I'm a final-year B.Tech student (Electronics and Communication) based in Jaipur, with a year of internship experience building and shipping software. I make web applications, developer tools and data projects, mostly in TypeScript, JavaScript and Python.
 
-**Ask my AI representative about my work, or book a call:** [echopair-gray.vercel.app](https://echopair-gray.vercel.app)
+**Open to full-time and internship roles across technology teams.**
+
+[Ask my assistant about my work](https://echopair-gray.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tiwariharshita12) · [Email](mailto:harshitatiwari0012@gmail.com)
 
 ## Experience
 
-**Full Stack Developer Intern, NullClass** · Remote · Nov 2025 – Present
+**Full Stack Developer Intern, NullClass** · Remote · Nov 2025 – Oct 2026
 
-- Build and ship web application features with React.js, JavaScript and REST APIs in an Agile team, with regular code reviews
-- Cut website latency by 20% by optimising page performance and data loading, contributing to a 15% rise in site traffic
-- Test and debug features end to end, resolving defects before release
+- Cut website latency by **20%** (2.5 s to 2.0 s) by optimising page performance and data loading, contributing to a **15%** rise in site traffic
+- Fixed **23 out of 30** reported bugs through end-to-end testing, debugging and code reviews
+- Built and shipped web application features with React.js, JavaScript and REST APIs in an Agile team
+- Gave about **15 project presentations** in team meetings
 
 ## Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [EchoPair](https://github.com/TiwariHarshita/EchoPair) · [live](https://echopair-gray.vercel.app) | AI assistant that answers recruiters' questions from my resume and repos, and books interviews | Next.js, TypeScript, Gemini, Pinecone, Vapi |
-| [DoctorDebug](https://github.com/TiwariHarshita/doctorDebug) · [live](https://doctordebug-rho.vercel.app) · [npm](https://www.npmjs.com/package/@nofacecodexd/crackdock) | Error monitoring for Node.js apps, with an npm SDK and AI analysis of failures | React, Express, PostgreSQL, Prisma |
-| [Trace](https://github.com/TiwariHarshita/tracify) | Turns a CSV into a shareable report where every number shows how it was calculated | FastAPI, DuckDB, PostgreSQL, React |
-| [RecoverAI](https://github.com/TiwariHarshita/recoverAI) | Picks the best action to recover failed payments for Razorpay merchants | FastAPI, CatBoost, PostgreSQL |
-| [Futures Backtesting](https://github.com/TiwariHarshita/Quantitative-Futures-Market-Analysis-Strategy-Backtesting) | Tests momentum and mean-reversion strategies with walk-forward validation | Python, Pandas, SciPy |
+| **[DoctorDebug](https://github.com/TiwariHarshita/doctorDebug)**<br>[Live site](https://doctordebug-rho.vercel.app) · [npm](https://www.npmjs.com/package/@nofacecodexd/crackdock) | Captures application errors, groups repeats into incidents and suggests causes. 21 API endpoints and a published npm package | TypeScript, React, Express, PostgreSQL |
+| **[EchoPair](https://github.com/TiwariHarshita/EchoPair)**<br>[Live site](https://echopair-gray.vercel.app) | Chat and voice assistant that answers recruiters' questions from my resume and code, and books interviews | TypeScript, Next.js, Pinecone, Vapi |
+| **[Trace](https://github.com/TiwariHarshita/tracify)** | Turns a CSV into a shareable report where every number shows how it was calculated. 159 automated tests | Python, FastAPI, DuckDB, React |
+| **[RecoverAI](https://github.com/TiwariHarshita/recoverAI)** | Scores ways to recover failed payments and picks one that fits the merchant's rules. 248 automated tests | Python, FastAPI, CatBoost, PostgreSQL |
+| **[Futures Backtesting](https://github.com/TiwariHarshita/Quantitative-Futures-Market-Analysis-Strategy-Backtesting)** | Tests trading strategies on past data, including trading costs | Python, Pandas, SciPy |
 
-## Tech
+## Skills
 
-**Languages:** TypeScript, JavaScript, Python, C++  
-**Backend:** Node.js, Express, FastAPI, REST APIs  
-**Data:** PostgreSQL, MongoDB, Prisma, DuckDB  
-**Frontend:** React, Next.js, Tailwind CSS  
-**Tools:** Docker, Git, Vercel, Render
+**Languages:** JavaScript, TypeScript, Python, C++, C, SQL  
+**Frameworks and libraries:** React, Next.js, Node.js, Express, FastAPI, Tailwind CSS, Prisma, Pandas  
+**Databases:** PostgreSQL, MongoDB, Redis, DuckDB  
+**Tools:** Git, GitHub Actions, Docker, Postman, Pytest, Vitest, Vercel, Render
 
-## Community
+## Leadership and achievements
 
 - Tech lead for the Vivacity 2025 cultural fest website, with a team of six
-- Ran React workshops for 40+ students with Google Developer Group
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/tiwariharshita12) · [harshitatiwari0012@gmail.com](mailto:harshitatiwari0012@gmail.com)
+- Taught React to 40+ students with Google Developer Group and helped run a 3,000+ person hackathon
+- Semi-finalist, Meesho ScriptedBy{Her} 2.0 Hackathon (2026)
+- Solved 400+ problems on LeetCode
